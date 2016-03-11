@@ -1,0 +1,5 @@
+[Was war zu tun?](https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Aufgabe)  
+[Wie werden die Tweets eingelesen?](https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Reader)  
+[Wörterbücher - Was ist das?] (https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Woerterbuecher)   
+[Wie funktioniert die Bewertung?] (https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Bewertung)  
+[Wie fielen die Ergebnisse aus?] (https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Ergebnisse)
