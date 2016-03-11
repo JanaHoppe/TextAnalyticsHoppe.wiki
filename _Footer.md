@@ -1,1 +1,0 @@
-![TwitterBild](https://www.vdi.de/fileadmin/vdi_de/pages_bilder/twitter-logo-1.png)
