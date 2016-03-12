@@ -27,4 +27,36 @@ Bei diesem Wörterbuch wurden insgesamt vier Klassen erstellt, von denen drei de
 In der Klasse _WoerterbuchWoerter2_ wird ein Array mit allen Wörter erstellt. Nach der Unterteilung der gesamten Zeile in einzelne Teile, muss auch der String _words_ noch einmal in zwei Teile aufgespalten werden, um am Ende nur das Wort im Array speichern zu können. Dies geschieht anhand der Trennung durch das "="-Zeichen. So kann jedes Wort durch eine for-Schleife ohne einzeln im Array abgespeichert werden. Genau so funktionieren auch die Klassen _WoerterbuchBewertung2_ und _WoerterbuchStaerke_, in denen aus den einzelnen Bewertungen und Typen Arrays erstellt werden. 
 Um die Art der Bewertung des AFINN und des Subjclueslen1-HLTEMNLP05 aneinander anzupassen werden in der Klasse WoerterbuchBewertung3 andere Bewertungen für das Subjclueslen1-HLTEMNLP05 errechnet. Jedem Wort mit starker Subjektivität und der Bewertung "positiv", wird der Wert 2 zugewiesen und jedem Wort mit schwacher Subjektivität und der Bewertung "positiv", wird der Wert 1 zugewiesen. Jedem Wort mit starker Subjektivität und der Bewertung "negativ", wird der Wert 3 zugewiesen und  jedem Wort mit schwacher Subjektivität und der Bewertung "negativ", wird der Wert 1 zugewiesen. Wörtern mit der Bewertung "neutral" wird immer der Wert 0 zugewiesen.
 
+~~~ 	
+public static int[] erstelle() {
+			
+			String[] bewertung2 = WoerterbuchBewertung2.erstelle("src/test/resources/test/subjclueslen1-HLTEMNLP05.txt");
+	        String[] staerke = WoerterbuchStärke.erstelle("src/test/resources/test/subjclueslen1-HLTEMNLP05.txt");
+	        int [] bewertungArray = new int[bewertung2.length]; 
+	   
+			
+			for (int i = 0; i < bewertungArray.length; i++) { 
+				
+				if ((bewertung2[i].equals("positive")) && (staerke[i].equals("strongsubj"))) {
+					bewertungArray[i]=2; 
+				} 
+				else if ((bewertung2[i].equals("positive")) && (staerke[i].equals("weaksubj"))) {
+					bewertungArray[i]=1; 
+				} 
+				else if ((bewertung2[i].equals("negative")) && (staerke[i].equals("strongsubj"))) {
+					bewertungArray[i]=-3; 
+				} 
+				else if ((bewertung2[i].equals("negative")) && (staerke[i].equals("weaksubj"))) {
+					bewertungArray[i]=-1; 
+				} 
+				else if (bewertung2[i].equals("neutral")) {
+					bewertungArray[i]=0; 
+				}
+			}
+			
+			return bewertungArray; 
+		
+	} 
+ ~~~
+
 Die UnitTest zu den Klassen heißen _WoerterbuchWoerter2Test_, _WoerterbuchBewertung2Test_, _WoerterbuchStaerkeTest_ und _WoerterbuchBewertung3Test_. 
