@@ -22,4 +22,4 @@ type=weaksubj len=1 word1=abandoned pos1=adj stemmed1=n priorpolarity=negative
  
 Für den hier vorgestellten Ansatz sind dabei nur der Typ, das Wort selbst und die Bewertung relevant. Der Typ gibt an, ob es sich um ein schwach oder stark subjektiv ist und die Bewertung wird nur erfolgt nicht anhand einer Skala, sondern es wir nur festgelegt, ob ein Wort positiv, negativ oder neutral ist. 
 
-Bei diesem Wörterbuch wurden insgesamt vier Klassen erstellt, von denen drei dem reinen Einlesen und Erstellen eines Arrays dienen und eine die Bewertung an die durch das AFINN vorgenommene Bewertung anpassen soll. 
+Bei diesem Wörterbuch wurden insgesamt vier Klassen erstellt, von denen drei dem reinen Einlesen und Erstellen eines Arrays dienen und eine die Bewertung an die durch das AFINN vorgenommene Bewertung anpassen soll. Auch hier werden die einzelnen Zeilen zunächst wieder in Teile (_parts_) unterteilt. Relevant sind dabei der ersten Teil (_parts[0]_), der den Typen enthält, der dritte Teil (_parts[2]_), der das Word enthält, und der letzte Teil (_parts[5]_), der die Bewertung enthält. 
