@@ -5,9 +5,9 @@ Besonders wichtig ist natürlich, welche Ergebnisse mit der hier vorgestellten H
 **→** Das sind ca. 58 % aller Tweets
 * Es wurden insgesamt 4291 Tweets als positiv klassifiziert, von denen 2427 auch wirklich positiv (true positive) waren.   
 **→** Dies sind ca. 58% (Recall) aller positiven Tweets. Die Präzision (Precision) liegt dabei bei ca. 57%, was ein F-measure von ca. 57& ergibt. 
-* Es wurden insgesamt 1005 Tweets als negativ klassifiziert, von denen 561 auch wirklich negativ (true positive) waren. 
+* Es wurden insgesamt 1005 Tweets als negativ klassifiziert, von denen 561 auch wirklich negativ (true positive) waren.     
 **→** Dies sind ca. 56% (Recall) aller negativen Tweets. Die Präzision (Precision) liegt dabei bei ca. 31 %, was ein F-measure von ca. 40% ergibt. 
-* Es wurden insgesamt 6042 Tweets als neutral klassifiziert, von denen 3589 auch wirklich neutral (true positive) waren. 
+* Es wurden insgesamt 6042 Tweets als neutral klassifiziert, von denen 3589 auch wirklich neutral (true positive) waren.    
 **→** Dies sind ca. 59% (Recall) aller neutralen Tweets. Die Präzision (Precision) liegt dabei bei ca. 67%, was ein F-measure von ca. 63% ergibt. 
 
 Um diese Ergebnisse richtig einordnen zu können, werden sie zunächst im Vergleich zur Baseline und dann im Vergleich zu den Ergebnissen der eingereichten Projekte zu dieser SemEval-Aufgabe betrachtet. 
