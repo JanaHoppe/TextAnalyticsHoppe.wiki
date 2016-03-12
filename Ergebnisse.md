@@ -38,3 +38,5 @@ Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Al
 Diese Werte sind besser als die mit der Baseline erreichen Ergebnisse. Die Baseline bedeutet in diesem Fall, dass alle Tweets als neutral klassifiziert werden. Dadurch werden ca. 50% aller Tweets richtig klassifiziert, was mit der Verwendung des hier vorgestellten Algorithmus verbessert werden konnte. 
 
 **Vergleich zu SemEval-Ergebnissen**  
+
+Alle eingereichten Ergebnisse im Überblick finden Sie unter [SemEval Task 10 Results](https://docs.google.com/document/d/1WV-XTvQDpuH_IfKrjzeZ361s1ykcskDNNuOV3oI39_c/edit?pref=2&pli=1). 
