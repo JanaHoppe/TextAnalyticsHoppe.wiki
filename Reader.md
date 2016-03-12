@@ -7,5 +7,5 @@ Die verwendete Textdatei mit allen Trainings- und auch Developmentdaten bestseht
 
 Die Datei wird beim Reader (_Reader_Twitter.class_) zunächst eingelesen und in der String-Liste _lines_ gespeichert. Solange die Länge dieser Liste größer ist als die Anzahl der bisher durchgegangenen Zeilen, die in der Integer-Variable _currentLine_ gespeichert wird, läuft der Reader weiter. 
 
-Damit die Datei am Ende richtig eingelesen wird und auch in diesem Projekt verwendet werden kann, wurde die Tatsache ausgenutzt, dass die einzelnen Bestandteile jeder Zeile durch einen Tabstop getrennt sind. Dadurch ist es möglich, jede Zeile in vier einzelne Teile (_parts_) zu unterteilen, wobei besonders der der dritte (_parts[2]_) und der vierte (_parts[3]_) für das weitere Arbeiten mit der Date relevant sind. 
-
+Damit die Datei am Ende richtig eingelesen wird und auch in diesem Projekt verwendet werden kann, wurde die Tatsache ausgenutzt, dass die einzelnen Bestandteile jeder Zeile durch einen Tabstop getrennt sind. Dadurch ist es möglich, jede Zeile in vier einzelne Teile (_parts_) zu unterteilen, wobei besonders der der dritte (_parts[2]_) und der vierte (_parts[3]_) für das weitere Arbeiten mit der Datei relevant sind.   
+* parts[2] beinhaltet die wichtige Klassifikation des Tweets und wird 
