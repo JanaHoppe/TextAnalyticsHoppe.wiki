@@ -38,6 +38,6 @@ Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Al
 Diese Werte sind besser als die mit der Baseline erreichen Ergebnisse. Die Baseline bedeutet in diesem Fall, dass alle Tweets als neutral klassifiziert werden. Dadurch werden ca. 50% aller Tweets richtig klassifiziert, was mit der Verwendung des hier vorgestellten Algorithmus verbessert werden konnte. 
 
 **Vergleich zu SemEval-Ergebnissen**  
-Um die hier erzielten Ergebnisse mit den eingereichten Arbeiten der SemEval-Challenge 2015 vergleich zu können müssen die beiden F-measures für positive und negative Tweets addiert und durch zwei dividiert werden. Man erhält in diesem Fall einen Wert von ca. 48,55. 
+Um die hier erzielten Ergebnisse mit den eingereichten Arbeiten der SemEval-Challenge 2015 vergleich zu können müssen die beiden F-measures für positive und negative Tweets addiert und durch zwei dividiert werden. Man erhält in diesem Fall einen Wert von ca. 48,55. Damit kann der Algorithmus zwar mit den besten der eingereichten Ergebnisse nicht mithalten, jedoch ist er auch nicht die schlechteste Lösung. 
 
 Alle eingereichten Ergebnisse im Überblick finden Sie unter [SemEval Task 10 Results](https://docs.google.com/document/d/1WV-XTvQDpuH_IfKrjzeZ361s1ykcskDNNuOV3oI39_c/edit?pref=2&pli=1). 
