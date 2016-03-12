@@ -14,7 +14,7 @@ Um besser mit dem Wort und der Bewertung umgehen zu können, wurden zwei Klassen
 In der Klasse _WoerterbuchWoerter_, durch die ein Array mit allen Wörter entstehen soll, ist besonders der erste Teil einer Zeile (_parts[0]_) relevant, da jede Zeile mit einem Wort beginnt und diese in dieser Klasse erfasst werden sollen. Durch eine for-Schleife, in der das Wort der gerade gelesenen Zeile im String _words_ zwischengespeichert wird, wird dann jedes Wort dem Array (_String[] woerterArray_) hinzugefügt, sodass am Ende ein Array aus 2477 Wörtern entsteht.   
 In der Klasse _WoerterbuchBewertung_ wird genau das gleiche gemacht, nur das in diesem Fall der zweite Teil der Zeile (_parts[1]_) von Relevanz ist. Ebenfalls durch eine for-Schleife werden hier alle Bewertungen einem Array (_int[] bewertungArray_) hinzugefügt. 
 
-Die gleichen Klassen wurden auch verwendet, um die Smileys und ihre dazugehörigen Bewertungen aus der Datei Emoticons.txt einzulesen und daraus Arrays zu erstellen. Diese Datei besteht aus den wichtigsten Smileys/Emotiocons und wurde zuvor selber erstellt, da es bisher kein einheitliches Wörterbuch hierzu gibt. Auch die Bewertungen entsprechen der eingehen Einschätzung. 
+Die gleichen Klassen wurden auch verwendet, um die Smileys und ihre dazugehörigen Bewertungen aus der Datei Emoticons.txt einzulesen und daraus Arrays zu erstellen. Diese Datei besteht aus den wichtigsten Smileys/Emotiocons und wurde zuvor selber erstellt, da es bisher kein einheitliches Wörterbuch hierzu gibt. Auch die Bewertungen entsprechen der eigenen Einschätzung. 
 
 Die UnitTests zu den Klassen heißen _WoerterbuchWoerterTest_ und _WoerterbuchBewertungTest_. 
 
