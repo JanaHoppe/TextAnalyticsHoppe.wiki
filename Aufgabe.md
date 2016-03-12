@@ -1,10 +1,9 @@
 ### DIE AUFGABE 
 
-Bei der hier Vorbestellung Aufgabe handelt sich um Aufgabenteil B der Aufgabe 10 der SemEval-Challange 2015. Dies wird auf der offiziellen Seite wie folgt beschreiben: 
+Bei der hier Vorbestellung Aufgabe handelt sich um Aufgabenteil B der Aufgabe 10 der SemEval-Challange 2015. Dieser wird auf der offiziellen Seite wie folgt beschreiben: 
 
 > Subtask B: Message Polarity Classification: Given a message, classify whether the message is of positive, negative, or neutral sentiment. For messages conveying both a positive and negative sentiment, whichever is the stronger sentiment should be chosen.
 
-Es geht also wie bereits beschrieben darum einen gegebenen Tweet als positiv, negativ oder neutral zu klassifizieren. Sollten eine Nachricht sowohl Positives, als auch Negatives enthalten, ist diese nicht zwangsläufig neutral. Es soll stattdessen geprüft werden, ob eines dieser Gefühle durch die Wahl der Worte stärker ist als das andere.   
-Bei der Bestimmung des Gefühls wird das Thema des Tweets nicht in die Analyse mit einbezogen. Es geht nur um das Gefühl, das vermittle wird, und nicht um die Meinung bzw. Gefühle des Authors gegenüber einem Thema. 
+Es geht also wie bereits beschrieben darum einen gegebenen Tweet als positiv, negativ oder neutral zu klassifizieren. Sollten eine Nachricht sowohl Positives, als auch Negatives enthalten, ist diese nicht zwangsläufig neutral. Es soll stattdessen geprüft werden, ob eines dieser Gefühle durch die Wahl der Worte stärker ist als das andere. Bei der Bestimmung des Gefühls wird das Thema des Tweets nicht in die Analyse mit einbezogen. Es geht nur um das Gefühl, das vermittle wird, und nicht um die Meinung bzw. Gefühle des Authors gegenüber einem Thema. 
 
 Weitere Informationen finden Sie unter [SemEval-2015 Task 10](http://alt.qcri.org/semeval2015/task10/). 
