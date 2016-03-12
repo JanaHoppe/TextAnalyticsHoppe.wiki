@@ -1,9 +1,13 @@
 ## DIE ERGEBNISSE 
 
 Besonders wichtig ist natürlich, welche Ergebnisse mit der hier vorgestellten Herangehensweise erzielt werden können. Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Algorithmus konnten folgende Ergebnisse mit den Trainingsdaten erzielt werden: 
-* Es wurden 6577 der insgesamt 11338 Tweets wichtig klassifiziert.   
+* Es wurden 6577 der insgesamt 11338 Tweets richtig klassifiziert.   
 **→** Das sind ca. 58 % aller Tweets
 * Es wurden insgesamt 4291 Tweets als positiv klassifiziert, von denen 2427 auch wirklich positiv (true positive) waren.   
-**→** 
+**→** Dies sind ca. 58% (Recall) aller positiven Tweets. Die Präzision (Precision) liegt dabei bei ca. 57%, was ein F-measure von ca. 57& ergibt. 
+* Es wurden insgesamt 1005 Tweets als negativ klassifiziert, von denen 561 auch wirklich negativ (true positive) waren. 
+**→** Dies sind ca. 56% (Recall) aller negativen Tweets. Die Präzision (Precision) liegt dabei bei ca. 31 %, was ein F-measure von ca. 40% ergibt. 
+* Es wurden insgesamt 6042 Tweets als neutral klassifiziert, von denen 3589 auch wirklich neutral (true positive) waren. 
+**→** Dies sind ca. 59% (Recall) aller neutralen Tweets. Die Präzision (Precision) liegt dabei bei ca. 67%, was ein F-measure von ca. 63% ergibt. 
 
 Um diese Ergebnisse richtig einordnen zu können, werden sie zunächst im Vergleich zur Baseline und dann im Vergleich zu den Ergebnissen der eingereichten Projekte zu dieser SemEval-Aufgabe betrachtet. 
