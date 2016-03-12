@@ -8,7 +8,7 @@ Beim ScoreDetector2 wird nach dem gleichen Prinzip gerechnet, jedoch mit den Wö
 Die zu diesen Klassen gehörenden UnitTests heißen _ScoreDetector1Test_ und _ScoreDetector2Test_. 
 
 **OpinionFinder**    
-In der Klasse _OpinionFinder_ werden beide errechneten Scores miteinander kombiniert. Für jedes Cas bzw. jeden Tweet werden der OpinionScore1 und der OpinionScore2 miteinander aufaddiert und durch zwei dividiert. Ist dieser Wert größer als 1, dann wird ein Tweet als positiv klassifiziert. Ist der Wert kleiner als -1,5, wird der Tweet als negativ klassifiziert, und liegt der Wert zwischen -1,5 und 1, dann wird der Tweet als neutral klassifiziert. Diese Grenzwerte ergaben sich durch das testen unterschiedlicher Kombinationen und erbrachten die besten Ergebnisse. 
+In der Klasse _OpinionFinder_ werden beide errechneten Scores miteinander kombiniert. Für jedes Cas bzw. jeden Tweet werden der OpinionScore1 und der OpinionScore2 miteinander aufaddiert und durch zwei dividiert. Ist dieser Wert größer als 1, dann wird ein Tweet als positiv klassifiziert. Ist der Wert kleiner als -1,5, wird der Tweet als negativ klassifiziert, und liegt der Wert zwischen -1,5 und 1, dann wird der Tweet als neutral klassifiziert. Diese Grenzwerte ergaben sich durch das testen unterschiedlicher Kombinationen und erbrachten die besten Ergebnisse.    
 Der Code zu dieser Beschreibung sieht wie folgt aus: 
 
  ~~~
