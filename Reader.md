@@ -10,3 +10,5 @@ Die Datei wird beim Reader (_Reader_Twitter.class_) zunächst eingelesen und in 
 Damit die Datei am Ende richtig eingelesen wird und auch in diesem Projekt verwendet werden kann, wurde die Tatsache ausgenutzt, dass die einzelnen Bestandteile jeder Zeile durch einen Tabstop getrennt sind. Dadurch ist es möglich, jede Zeile in vier einzelne Teile (_parts_) zu unterteilen, wobei besonders der der dritte (_parts[2]_) und der vierte (_parts[3]_) für das weitere Arbeiten mit der Datei relevant sind.   
 * _parts[2]_ beinhaltet die richtige Klassifikation des Tweets und wird jedem Cas in der zuvor erstellten Annotation _TweetOpinion_ als _opinion_ hinzugefügt. 
 * _parts[3]_ beinhaltet die geschriebene Nachricht und wird jedem Cas als DocumentText hinzugefügt. 
+
+Der UnitTest zum Reader heißt _ReaderTest.class_. 
