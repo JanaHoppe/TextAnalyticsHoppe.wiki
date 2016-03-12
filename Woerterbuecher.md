@@ -14,12 +14,13 @@ Um besser mit dem Wort und der Bewertung umgehen zu können, wurden zwei Klassen
 In der Klasse _WoerterbuchWoerter_, durch die ein Array mit allen Wörter entstehen soll, ist besonders der erste Teil einer Zeile (_parts[0]_) relevant, da jede Zeile mit einem Wort beginnt und diese in dieser Klasse erfasst werden sollen. Durch eine for-Schleife wird dann jedes Wort dem Array hinzugefügt, sodass am Ende Array aus 2477 Wörtern entsteht.   
 In der Klasse _WoerterbuchBewertung_ wird genau das gleiche gemacht, nur das in diesem Fall der zweite Teil der Zeile (_parts[1]_) von Relevanz ist. Ebenfalls durch eine for-Schleife werden hier alle Bewertungen einem Array hinzugefügt. 
 
+Die UnitTests zu den Klassen heißen _WoerterbuchWoerterTest_ und _WoerterbuchBewertungTest_. 
+
 ### Subjclueslen1-HLTEMNLP05
 
 Das zweite Wörterbuch, mit dem hier gearbeitet wird, unterscheidet sich stark vom AFINN. Das Subjclueslen1-HLTEMNLP05 besteht insgesamt aus 8222 Wörter und Bewertungen. In jeder Zeile steht wie auch beim AFINN jeweils ein Wort, jedoch sind diese Zeilen gänzlich anders aufgebaut, wie dieses Bespiel zeigt: 
   
 type=weaksubj len=1 word1=abandoned pos1=adj stemmed1=n priorpolarity=negative  
  
-Für den hier vorgestellten Ansatz sind dabei nur der Typ, das Wort selbst und die Bewertung relevant. Der Typ gibt an, ob es sich um ein schwach oder stark subjektiv ist und die Bewertung wird nur erfolgt nicht anhand einer Skala, sondern es wir nur festgelegt, ob ein Wort positiv, negativ oder neutral ist. 
-
+Für den hier vorgestellten Ansatz sind dabei nur der Typ, das Wort selbst und die Bewertung relevant. Der Typ gibt an, ob es sich um ein schwach oder stark subjektiv ist und die Bewertung wird nur erfolgt nicht anhand einer Skala, sondern es wir nur festgelegt, ob ein Wort positiv, negativ oder neutral ist.    
 Bei diesem Wörterbuch wurden insgesamt vier Klassen erstellt, von denen drei dem reinen Einlesen und Erstellen eines Arrays dienen und eine die Bewertung an die durch das AFINN vorgenommene Bewertung anpassen soll. Auch hier werden die einzelnen Zeilen zunächst wieder in Teile (_parts_) unterteilt. Relevant sind dabei der ersten Teil (_parts[0]_), der den Typen enthält, der dritte Teil (_parts[2]_), der das Word enthält, und der letzte Teil (_parts[5]_), der die Bewertung enthält. 
