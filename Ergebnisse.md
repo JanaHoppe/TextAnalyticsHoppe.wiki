@@ -1,6 +1,6 @@
 ## DIE ERGEBNISSE 
 
-Besonders wichtig ist natürlich, welche Ergebnisse mit der hier vorgestellten Herangehensweise erzielt werden können. 
+Besonders wichtig ist natürlich, welche Ergebnisse mit der hier vorgestellten Herangehensweise erzielt werden können. Diese wurden in der Klasse _EvaluatorExample_ berechnet.  
 
 Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Algorithmus konnten folgende Ergebnisse mit den Trainingsdaten erzielt werden: 
 * Es wurden 6577 der insgesamt 11338 Tweets richtig klassifiziert.   
