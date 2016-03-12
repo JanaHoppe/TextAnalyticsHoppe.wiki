@@ -1,5 +1,6 @@
 ## DIE ERGEBNISSE 
 
+**EvaluatorExample**   
 Besonders wichtig ist natürlich, welche Ergebnisse mit der hier vorgestellten Herangehensweise erzielt werden können. Diese werden in der Klasse _EvaluatorExample_ berechnet.  
 Durch die Abfrage von drei If-Bedingungen werden in dieser Klasse zunächst die Anzahlen der wirklich positiven, negativen und neutralen Tweets erfasst und in den Variablen _actualPos_, _actualNeg_ und _actualNeu_ gespeichert.  
 Weiterhin wird erfasst, wie viele der Tweets insgesamt korrekt klassifiziert werden. Dies geschieht ebenfalls durch die Abfrage einer If-Bedingung, die den Integer_ correct_ immer um 1 erhöht, wenn das mit dem Algorithmus gefundene Gefühl mit dem wirklich Gefühl des Tweets übereinstimmt. Dieser Wert wird am Ende noch in Prozent umgerechnet, indem man ihn durch die Anzahl der Tweets (_nrOfDocuments_) teilt, die bei jedem Durchlauf der Process-Methode um eins erhöht wird.   
@@ -8,7 +9,7 @@ Um später sagen zu können, wie zuverlässig der Algorithmus im Bezug auf die e
 * int negativ: Anzahl der vom Algorithmus als negativ klassifizierten Tweets
 * int neutral: Anzahl der vom Algorithmus als neutral klassifizierten Tweets
 
-
+**Berechnete Ergebnisse**   
 Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Algorithmus konnten folgende Ergebnisse mit den Trainingsdaten erzielt werden: 
 * Es wurden 6577 der insgesamt 11338 Tweets richtig klassifiziert.   
 **→** Das sind ca. 58 % aller Tweets
