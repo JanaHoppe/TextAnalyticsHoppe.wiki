@@ -36,3 +36,5 @@ Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Al
 **→** Dies sind ca. 59% (Recall) aller neutralen Tweets. Die Präzision (Precision) liegt dabei bei ca. 67%, was ein F-measure von ca. 63% ergibt. 
 
 Diese Werte sind besser als die mit der Baseline erreichen Ergebnisse. Die Baseline bedeutet in diesem Fall, dass alle Tweets als neutral klassifiziert werden. Dadurch werden ca. 50% aller Tweets richtig klassifiziert, was mit der Verwendung des hier vorgestellten Algorithmus verbessert werden konnte. 
+
+**Vergleich zu SemEval-Ergebnissen**  
