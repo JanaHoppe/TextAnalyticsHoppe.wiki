@@ -3,7 +3,7 @@
 Die Tweets, mit denen gearbeitet wird und die bei der Entwicklung als Trainingsdaten dienten, mussten zunächst aus Twitter heruntergeladen werden. Von SemEval wurde dafür ein Skript zur Verfügung gestellt und eine Datei mit den Identifikationsnummern aller zu verwendenden Nachrichten.   
 Die verwendete Textdatei mit allen Trainings- und auch Developmentdaten bestseht hier aus 11338. In jeder Zeile der Datei  stehen jeweils zwei Identifikationsnummer, die richtige Klassifizierung des Tweets und natürlich die Nachricht selber. Die einzelnen Bestandteile jeder Zeile wurden durch Tabstops getrennt.  
 
- BILD???
+![BildTweets](https://cloud.githubusercontent.com/assets/15377322/13723215/94695cae-e85e-11e5-84bc-c6eba52a30a0.jpg)
 
 Die Datei wird beim Reader (_Reader_Twitter.class_) zunächst eingelesen und in der String-Liste _lines_ gespeichert. Solange die Länge dieser Liste größer ist als die Anzahl der bisher durchgegangenen Zeilen, die in der Integer-Variable _currentLine_ gespeichert wird, läuft der Reader weiter. 
 
