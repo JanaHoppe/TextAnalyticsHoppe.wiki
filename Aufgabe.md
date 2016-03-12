@@ -6,3 +6,5 @@ Bei der hier Vorbestellung Aufgabe handelt sich um Aufgabenteil B der Aufgabe 10
 
 Es geht also wie bereits beschrieben darum einen gegebenen Tweet als positiv, negativ oder neutral zu klassifizieren. Sollten eine Nachricht sowohl Positives, als auch Negatives enthalten, ist diese nicht zwangsläufig neutral. Es soll stattdessen geprüft werden, ob eines dieser Gefühle durch die Wahl der Worte stärker ist als das andere. Bei der Bestimmung des Gefühls wird das Thema des Tweets nicht in die Analyse mit einbezogen. Es geht nur um das Gefühl, das vermittle wird, und nicht um die Meinung bzw. Gefühle des Authors gegenüber einem Thema.   
 Weitere Informationen finden Sie unter [SemEval-2015 Task 10](http://alt.qcri.org/semeval2015/task10/). 
+
+Zusätzlich zu der Lösung der gestellten Aufgabe, ging es bei diesem Projekt auch darum, DKPro richtig zu benutzen. Weiterhin sollten so viele UnitTests wie möglich durchgeführt werden, um zu testen, ob die einzelnen Klassen auch wirklich ihren Zweck erfüllen. 
