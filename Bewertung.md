@@ -39,4 +39,4 @@ Der Code zu dieser Beschreibung sieht wie folgt aus:
     }
  ~~~
 
-Der zu dieser Klasse gehörende UniTest heißt _OpinionFinderTest_.
+Der zu dieser Klasse gehörende UnitTest heißt _OpinionFinderTest_.
