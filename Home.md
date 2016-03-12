@@ -4,7 +4,7 @@
 
 ##WORUM GEHT´S?
 
-bla bla bla 
+Die Menschen kommunizieren heute immer mehr über Facebook, Twitter und Co., wodurch sich eine neue Art entwickelt hat, anderen seine Meinung mitzuteilen und die eignen Gefühle auszudrücken. Bei der "Sentiment Analysis" geht es darum, die vermittelten Gefühle durch einen Tweet bei Twitter zu analysieren und festzulegen, ob diese positiv, negativ oder neutral sind. 
 
 **THEMENÜBERSICHT**   
 1. [Was war zu tun?](https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Aufgabe)  
@@ -12,4 +12,3 @@ bla bla bla
 3. [Wörterbücher - Was ist das?] (https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Woerterbuecher)   
 4. [Wie funktioniert die Bewertung?] (https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Bewertung)  
 5. [Wie fielen die Ergebnisse aus?] (https://github.com/JanaHoppe/TextAnalyticsHoppe/wiki/Ergebnisse)
-
