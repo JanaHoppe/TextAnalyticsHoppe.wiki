@@ -18,8 +18,11 @@ Um später sagen zu können, wie zuverlässig der Algorithmus im Bezug auf die e
 **→** _falsePositivNeutral_: Anzahl der davon eigentlich positiven Tweets   
 **→** _falseNegativNeutral_: Anzahl der davon eigentlich negativen Tweets   
 
-Mit diesem erfassten Werten können dann noch weitere Werte berechnet werden: 
+Mit diesen erfassten Werten können dann noch weitere Werte berechnet werden: 
 * _float percent_: Prozent Angabe zu den korrekt erkannten Tweets. Die Variable_ correct_ in Prozent umgerechnet, indem man ihn durch die Anzahl der Tweets (_nrOfDocuments_) teilt, die bei jedem Durchlauf der Process-Methode um eins erhöht wird.  
+* Precision (_precisionPos_, _precisionNeg_, _precisionNeu_): Anzahl der korrekt zu einem Gefühl zugeordneten Tweets dividiert durch die Addition des gleichen Wertes mit fälschlicherweise einem Gefühl zugeordneten Tweets.  
+* Recall (_recallPos_, _recallNeg_, _recallNeu_): Anzahl der korrekt zu einem Gefühl zugeordneten Tweets dividiert durch die Anzahl der insgesamt wirklich zu diesem Gefühl gehörenden Tweets. 
+* F-measure (_measurePos_, _measureNeg_, _measureNeu_): Kombination von Precision und Recall. 
 
 **Berechnete Ergebnisse**   
 Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Algorithmus konnten folgende Ergebnisse mit den Trainingsdaten erzielt werden: 
