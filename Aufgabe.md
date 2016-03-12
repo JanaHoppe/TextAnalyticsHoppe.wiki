@@ -1,4 +1,4 @@
-### DIE AUFGABE 
+## DIE AUFGABE 
 
 Bei der hier vorgestellten Aufgabe handelt sich um Aufgabenteil B der Aufgabe 10 der SemEval-Challenge 2015. Dieser wird auf der offiziellen Seite wie folgt beschrieben: 
 
