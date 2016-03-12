@@ -1,7 +1,11 @@
 ### DER READER
 
 Die Tweets, mit denen gearbeitet wird und die bei der Entwicklung als Trainingsdaten dienten, mussten zunächst aus Twitter heruntergeladen werden. Von SemEval wurde dafür ein Skript zur Verfügung gestellt und eine Datei mit den Identifikationsnummern aller zu verwendenden Nachrichten.   
-Die verwendete Textdatei mit allen Trainings- und auch Developmentdaten bestseht hier aus 11338. In jeder Zeile der Datei  stehen jeweils zwei Identifikationsnummer, die richtige Klassifizierung des Tweets und natürlich die Nachricht selber. Die einzelnen Bestandteile jeder Zeile wurden durch Tabstopps getrennt.   
+Die verwendete Textdatei mit allen Trainings- und auch Developmentdaten bestseht hier aus 11338. In jeder Zeile der Datei  stehen jeweils zwei Identifikationsnummer, die richtige Klassifizierung des Tweets und natürlich die Nachricht selber. Die einzelnen Bestandteile jeder Zeile wurden durch Tabstops getrennt.  
 
+ BILD???
 
+Die Datei wird beim Reader (_Reader_Twitter.class_) zunächst eingelesen und in der String-Liste _lines_ gespeichert. Solange die Länge dieser Liste größer ist als die Anzahl der bisher durchgegangenen Zeilen, die in der Integer-Variable _currentLine_ gespeichert wird, läuft der Reader weiter. 
+
+Damit die Datei am Ende richtig eingelesen wird und auch in diesem Projekt verwendet werden kann, wurde die Tatsache ausgenutzt, dass die einzelnen Bestandteile jeder Zeile durch einen Tabstop getrennt sind. Dadurch ist es möglich, jede Zeile in vier einzelne Teile (_parts_) zu unterteilen, wobei besonders der der dritte (_parts[2]_) und der vierte (_parts[3]_) für das weitere Arbeiten mit der Date relevant sind. 
 
