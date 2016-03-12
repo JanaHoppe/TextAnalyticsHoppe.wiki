@@ -19,8 +19,8 @@ Um später sagen zu können, wie zuverlässig der Algorithmus im Bezug auf die e
 **→** _falseNegativNeutral_: Anzahl der davon eigentlich negativen Tweets   
 
 Mit diesen erfassten Werten können dann noch weitere Werte berechnet werden: 
-* _float percent_: Prozent Angabe zu den korrekt erkannten Tweets. Die Variable_ correct_ in Prozent umgerechnet, indem man ihn durch die Anzahl der Tweets (_nrOfDocuments_) teilt, die bei jedem Durchlauf der Process-Methode um eins erhöht wird.  
-* Precision (_precisionPos_, _precisionNeg_, _precisionNeu_): Anzahl der korrekt zu einem Gefühl zugeordneten Tweets dividiert durch die Addition des gleichen Wertes mit fälschlicherweise einem Gefühl zugeordneten Tweets.  
+* _float percent_: Prozent Angabe zu den korrekt erkannten Tweets. Die Variable_ correct_ wird in Prozent umgerechnet, indem man sie durch die Anzahl der Tweets (_nrOfDocuments_) teilt, die bei jedem Durchlauf der Process-Methode um eins erhöht wird.  
+* Precision (_precisionPos_, _precisionNeg_, _precisionNeu_): Anzahl der korrekt zu einem Gefühl zugeordneten Tweets dividiert durch die Addition des gleichen Wertes mit den fälschlicherweise einem Gefühl zugeordneten Tweets.  
 * Recall (_recallPos_, _recallNeg_, _recallNeu_): Anzahl der korrekt zu einem Gefühl zugeordneten Tweets dividiert durch die Anzahl der insgesamt wirklich zu diesem Gefühl gehörenden Tweets. 
 * F-measure (_measurePos_, _measureNeg_, _measureNeu_): Kombination von Precision und Recall. 
 
@@ -29,7 +29,7 @@ Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Al
 * Es wurden 6577 der insgesamt 11338 Tweets richtig klassifiziert.   
 **→** Das sind ca. 58 % aller Tweets
 * Es wurden insgesamt 4291 Tweets als positiv klassifiziert, von denen 2427 auch wirklich positiv (true positive) waren.   
-**→** Dies sind ca. 58% (Recall) aller positiven Tweets. Die Präzision (Precision) liegt dabei bei ca. 57%, was ein F-measure von ca. 57& ergibt. 
+**→** Dies sind ca. 58% (Recall) aller positiven Tweets. Die Präzision (Precision) liegt dabei bei ca. 57%, was ein F-measure von ca. 57% ergibt. 
 * Es wurden insgesamt 1005 Tweets als negativ klassifiziert, von denen 561 auch wirklich negativ (true positive) waren.     
 **→** Dies sind ca. 56% (Recall) aller negativen Tweets. Die Präzision (Precision) liegt dabei bei ca. 31 %, was ein F-measure von ca. 40% ergibt. 
 * Es wurden insgesamt 6042 Tweets als neutral klassifiziert, von denen 3589 auch wirklich neutral (true positive) waren.    
@@ -38,6 +38,6 @@ Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Al
 Diese Werte sind besser als die mit der Baseline erreichen Ergebnisse. Die Baseline bedeutet in diesem Fall, dass alle Tweets als neutral klassifiziert werden. Dadurch werden ca. 50% aller Tweets richtig klassifiziert, was mit der Verwendung des hier vorgestellten Algorithmus verbessert werden konnte. 
 
 **Vergleich zu SemEval-Ergebnissen**  
-Um die hier erzielten Ergebnisse mit den eingereichten Arbeiten der SemEval-Challenge 2015 vergleich zu können müssen die beiden F-measures für positive und negative Tweets addiert und durch zwei dividiert werden. Man erhält in diesem Fall einen Wert von ca. 48,55. Damit kann der Algorithmus zwar mit den besten der eingereichten Ergebnisse nicht mithalten, jedoch ist er auch nicht die schlechteste Lösung. 
+Um die hier erzielten Ergebnisse mit den eingereichten Arbeiten der SemEval-Challenge 2015 vergleich zu können, müssen die beiden F-measures für positive und negative Tweets addiert und durch zwei dividiert werden. Man erhält in diesem Fall einen Wert von ca. 48,55. Damit kann der Algorithmus zwar mit den besten der eingereichten Ergebnisse nicht mithalten, jedoch ist er auch nicht die schlechteste Lösung. 
 
 Alle eingereichten Ergebnisse im Überblick finden Sie unter [SemEval Task 10 Results](https://docs.google.com/document/d/1WV-XTvQDpuH_IfKrjzeZ361s1ykcskDNNuOV3oI39_c/edit?pref=2&pli=1). 
