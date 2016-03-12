@@ -15,3 +15,6 @@ In der Klasse _WoerterbuchWoerter_, durch die ein Array mit allen Wörter entste
 In der Klasse _WoerterbuchBewertung_ wird genau das gleiche gemacht, nur das in diesem Fall der zweite Teil der Zeile (_parts[1]_) von Relevanz ist. Ebenfalls durch eine for-Schleife werden hier alle Bewertungen einem Array hinzugefügt. 
 
 ### Subjclueslen1-HLTEMNLP05
+
+Das zweite Wörterbuch, mit dem hier gearbeitet wird, unterscheidet sich stark vom AFINN. Das Subjclueslen1-HLTEMNLP05 besteht insgesamt aus 8222 Wörter und Bewertungen. In jeder Zeile steht wie auch beim AFINN jeweils ein Wort, jedoch sind diese Zeilen gänzlich anders aufgebaut, wie dieses Bespiel zeigt:   
+type=weaksubj len=1 word1=abandoned pos1=adj stemmed1=n priorpolarity=negative
