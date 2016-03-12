@@ -8,6 +8,6 @@ Beim ScoreDetector2 wird nach dem gleichen Prinzip gerechnet, jedoch mit den Wö
 Die zu diesen Klassen gehörenden UnitTests heißen _ScoreDetector1Test_ und _ScoreDetector2Test_. 
 
 **OpinionFinder**    
-
+bla bla 
 
 Der zu dieser Klasse gehörende UniTest heißt _OpinionFinderTest_.
