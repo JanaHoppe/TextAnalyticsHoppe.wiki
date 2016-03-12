@@ -35,4 +35,4 @@ Durch die Verwendung der zwei beschriebenen Wörterbücher und des erklärten Al
 * Es wurden insgesamt 6042 Tweets als neutral klassifiziert, von denen 3589 auch wirklich neutral (true positive) waren.    
 **→** Dies sind ca. 59% (Recall) aller neutralen Tweets. Die Präzision (Precision) liegt dabei bei ca. 67%, was ein F-measure von ca. 63% ergibt. 
 
-Um diese Ergebnisse richtig einordnen zu können, werden sie zunächst im Vergleich zur Baseline und dann im Vergleich zu den Ergebnissen der eingereichten Projekte zu dieser SemEval-Aufgabe betrachtet. 
+Diese Werte sind besser als die mit der Baseline erreichen Ergebnisse. Die Baseline bedeutet in diesem Fall, dass alle Tweets als neutral klassifiziert werden. Dadurch werden ca. 50% aller Tweets richtig klassifiziert, was mit der Verwendung des hier vorgestellten Algorithmus verbessert werden konnte. 
