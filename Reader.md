@@ -11,4 +11,4 @@ Damit die Datei am Ende richtig eingelesen wird und auch in diesem Projekt verwe
 * _parts[2]_ beinhaltet die richtige Klassifikation des Tweets und wird jedem Cas in der zuvor erstellten Annotation _TweetOpinion_ als _opinion_ hinzugefügt. 
 * _parts[3]_ beinhaltet die geschriebene Nachricht und wird jedem Cas als DocumentText hinzugefügt. 
 
-Der UnitTest zum Reader heißt _ReaderTest.class_. 
+Der UnitTest zum Reader heißt _ReaderTest_. 
