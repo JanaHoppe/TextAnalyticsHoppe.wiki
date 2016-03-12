@@ -11,7 +11,7 @@ In jeder Zeile des AFINN-Wörterbuchs steht immer jeweils genau ein Wort und die
 ![Bild_AFINN](https://cloud.githubusercontent.com/assets/15377322/13723389/b011faec-e863-11e5-85a9-470bf6024738.jpg)
 
 Um besser mit dem Wort und der Bewertung umgehen zu können, wurden zwei Klassen erstellt. In beiden Klassen wird die Datei zunächst durch einen File- und Buffered-Reader eingelesen und durch die Trennung durch den Tabstop in zwei Teile (_parts_) aufgeteilt. 
-In der Klasse _WoerterbuchWoerter_, durch die ein Array mit allen Wörter entstehen soll, ist besonders der erste Teil einer Zeile (_parts[0]_) relevant, da jede Zeile mit einem Wort beginnt und diese in dieser Klasse erfasst werden sollen. Durch eine for-Schleife wird dann jedes Wort dem Array (_String[] woerterArray_) hinzugefügt, sodass am Ende ein Array aus 2477 Wörtern entsteht.   
+In der Klasse _WoerterbuchWoerter_, durch die ein Array mit allen Wörter entstehen soll, ist besonders der erste Teil einer Zeile (_parts[0]_) relevant, da jede Zeile mit einem Wort beginnt und diese in dieser Klasse erfasst werden sollen. Durch eine fortschleife, in der das Wort der gerade gelesenen Zeile im String _words_ zwischengespeichert wird, wird dann jedes Wort dem Array (_String[] woerterArray_) hinzugefügt, sodass am Ende ein Array aus 2477 Wörtern entsteht.   
 In der Klasse _WoerterbuchBewertung_ wird genau das gleiche gemacht, nur das in diesem Fall der zweite Teil der Zeile (_parts[1]_) von Relevanz ist. Ebenfalls durch eine for-Schleife werden hier alle Bewertungen einem Array hinzugefügt. 
 
 Die UnitTests zu den Klassen heißen _WoerterbuchWoerterTest_ und _WoerterbuchBewertungTest_. 
