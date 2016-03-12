@@ -13,3 +13,5 @@ In jeder Zeile des AFINN-Wörterbuchs steht immer jeweils genau ein Wort und die
 Um besser mit dem Wort und der Bewertung umgehen zu können, wurden zwei Klassen erstellt. In beiden Klassen wird die Datei zunächst durch einen File- und Buffered-Reader eingelesen und durch die Trennung durch den Tabstop in zwei Teile (_parts_) aufgeteilt. 
 In der Klasse _WoerterbuchWoerter_, durch die ein Array mit allen Wörter entstehen soll, ist besonders der erste Teil einer Zeile (_parts[0]_) relevant, da jede Zeile mit einem Wort beginnt und diese in dieser Klasse erfasst werden sollen. Durch eine for-Schleife wird dann jedes Wort dem Array hinzugefügt, sodass am Ende Array aus 2477 Wörtern entsteht.   
 In der Klasse _WoerterbuchBewertung_ wird genau das gleiche gemacht, nur das in diesem Fall der zweite Teil der Zeile (_parts[1]_) von Relevanz ist. Ebenfalls durch eine for-Schleife werden hier alle Bewertungen einem Array hinzugefügt. 
+
+### Subjclueslen1-HLTEMNLP05
