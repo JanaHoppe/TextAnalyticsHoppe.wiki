@@ -16,6 +16,8 @@ In der Klasse _WoerterbuchBewertung_ wird genau das gleiche gemacht, nur das in 
 
 ### Subjclueslen1-HLTEMNLP05
 
-Das zweite Wörterbuch, mit dem hier gearbeitet wird, unterscheidet sich stark vom AFINN. Das Subjclueslen1-HLTEMNLP05 besteht insgesamt aus 8222 Wörter und Bewertungen. In jeder Zeile steht wie auch beim AFINN jeweils ein Wort, jedoch sind diese Zeilen gänzlich anders aufgebaut, wie dieses Bespiel zeigt:   
-_type=weaksubj len=1 word1=abandoned pos1=adj stemmed1=n priorpolarity=negative _  
+Das zweite Wörterbuch, mit dem hier gearbeitet wird, unterscheidet sich stark vom AFINN. Das Subjclueslen1-HLTEMNLP05 besteht insgesamt aus 8222 Wörter und Bewertungen. In jeder Zeile steht wie auch beim AFINN jeweils ein Wort, jedoch sind diese Zeilen gänzlich anders aufgebaut, wie dieses Bespiel zeigt: 
+  
+type=weaksubj len=1 word1=abandoned pos1=adj stemmed1=n priorpolarity=negative  
+ 
 Für den hier vorgestellten Ansatz sind dabei nur der Typ, das Wort selbst und die Bewertung relevant. Der Typ gibt an, ob es sich um ein schwach oder stark subjektiv ist und die Bewertung wird nur erfolgt nicht anhand einer Skala, sondern es wir nur festgelegt, ob ein Wort positiv, negativ oder neutral ist. 
